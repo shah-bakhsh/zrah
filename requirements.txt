@@ -1,0 +1,11 @@
+requests
+pandas
+numpy
+scikit-learn
+joblib
+tldextract
+scipy
+fastapi
+uvicorn
+streamlit
+pydantic
